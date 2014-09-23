@@ -6,13 +6,15 @@ Anthon-Starter is an installation helper for AOSC Linux distribution series. It 
 
 What I will need ?
 ==============
-* If you just want to download the compiled version of Anthon-Starter, you can download our pre-compiled version by visiting [here](https://github.com/AOSC-Dev/Anthon-Starter/raw/master/Development%20Snapshot%20(exe)/anthon-starter.exe) .And all you will need is a computer running Windows NT or later version.
+* If you just want to download the compiled version of Anthon-Starter, you can download our pre-compiled version by visiting [here](https://portal.anthonos.org/ast) .And all you will need is a computer running Windows NT or later version.
 
-* If you want to compile the source yourself, you will need a Bat to Exe Converter. You can get the source by cloning our repository.
+* If you want to compile the source yourself, you will need a complete MinGW environment. You can get the source by cloning our repository.
 
 I want to know who developed this !
 ==============
 
-* Junde Yi <lmy441900@gmail.com>
-* Haoming Xu <18929292333@163.com>
-* Zixing Liu <liushuyu011@gmail.com> 
+  * Junde Yi <lmy441900@gmail.com>
+  * Zixing Liu <liushuyu011@gmail.com>
+  * Nino <campermsn@gmail.com>
+  * Minhui Du <duminghui@126.com>
+  * Haoming Xu <18929292333@163.com>
